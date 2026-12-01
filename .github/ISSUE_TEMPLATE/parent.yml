@@ -5,8 +5,9 @@ body:
     attributes:
       value: |
         親 Issue には PR を結ばない。サブ Issue がすべて閉じたら閉じる。
+        エージェントが進めるときは、サブ Issue がすべて閉じたあと、「全体の確認方法」で人間の確認をもらってから閉じる。
         受け入れ条件は、サブ Issue に書く。
-        詳しくは CONTRIBUTING.md の「始める前に」を参照。
+        詳しくは CONTRIBUTING.md の「始める前に」と「渡された Issue をエージェントが最後まで進める」を参照。
   - type: textarea
     id: goal
     attributes:
@@ -25,5 +26,12 @@ body:
     attributes:
       label: サブ Issue の一覧と順番
       description: サブ Issue を作ってから埋めてよい。決定（docs/decisions/）の変更は、それだけで 1 つのサブ Issue にする。
+    validations:
+      required: true
+  - type: textarea
+    id: overall-check
+    attributes:
+      label: 全体の確認方法
+      description: サブ Issue がすべて閉じたあと、全体ができたことを人間が確かめる方法。確かめる入力と期待する結果を書く。入力は実在のものを使う。
     validations:
       required: true
