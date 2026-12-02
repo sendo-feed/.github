@@ -8,7 +8,7 @@ sendo-feed のリポジトリ（[sendo](https://github.com/sendo-feed/sendo)、[
 
 試作を繰り返し、一度決めたことでも気軽に変える。詳しくはインセプションデッキの[「12. 私たちの進め方」](https://github.com/sendo-feed/sendo/blob/main/docs/inception-deck.md)を参照。
 
-相談から Issue を作り、実装とレビューを回してマージし、親 Issue を閉じるまでの流れ（段階、人間が判断する場所、止まる条件）は、[開発の流れ](https://github.com/sendo-feed/sendo/blob/main/docs/development-flow.md)に図にしてある。このガイドとスキルが正本で、図はそこへの案内。
+相談から Issue を作り、実装とレビューを回してマージし、親 Issue を閉じるまでの流れ（段階、人間が判断する場所、止まる条件）は、[開発の流れ](https://github.com/sendo-feed/sendo/blob/main/docs/development-flow.md)に図にしてある。このガイド、スキル、sendo と sendo-reader の AGENTS.md の「変更の進め方」が正本で、図はそこへの案内。
 
 ## 言語
 
@@ -247,7 +247,7 @@ Issue テンプレート（「作業（1 本の PR）」と「親（大きい作
 
 ここに書いていないこと（Issue の書き方、レビューのラウンドの数え方、終了の条件、セキュリティ指摘の扱い）は、上の「始める前に」と「レビューの進め方」に従う。
 
-この流れは、「[進め方](#進め方)」から案内している開発の流れの図に描いてある。スキル（sendo と sendo-reader の `.claude/skills/` の `create-issue`、`resolve-issue`、`review-loop`）やこのガイドの流れ（段階、人間が判断する場所、止まる条件）を変えたら、図も直す。
+この流れは、「[進め方](#進め方)」から案内している開発の流れの図に描いてある。スキル（sendo と sendo-reader の `.claude/skills/` の `create-issue`、`resolve-issue`、`review-loop`）、このガイド、sendo と sendo-reader の AGENTS.md の「変更の進め方」の流れ（段階、人間が判断する場所、止まる条件）を変えたら、図も直す。図は sendo にあるので、sendo 以外のリポジトリの変更では、sendo に図を直す PR を別に出す。
 
 ### マージの指示と、及ぶ範囲
 
